@@ -1,0 +1,41 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background: #f7f7f7;
+    color: #333;
+}
+
+header {
+    background: #2c2c2c;
+    color: white;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    margin-right: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+main {
+    padding: 20px;
+}
+
+footer {
+    background: #eaeaea;
+    text-align: center;
+    padding: 10px;
+    margin-top: 40px;
+}
+article {
+    background: white;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-left: 5px solid #2c2c2c;
+    border-radius: 4px;
+}
+
+article h3 {
+    margin-top: 0;
+}
